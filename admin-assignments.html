@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Assignments Management
+</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body class="app-page">
+
+<div class="topbar">
+
+<div class="site-logo">
+
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8hnb1DSP6nHfCkqKZBzSTYflBk0CKhUeqFQ&s">
+
+<span>
+Code Tech
+</span>
+
+</div>
+
+</div>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<div class="sidebar-title">
+Admin Menu
+</div>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-dashboard.html'">
+Dashboard
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-courses.html'">
+Courses
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-materials.html'">
+Materials
+</button>
+
+<button
+class="nav-btn active">
+Assignments
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-students.html'">
+Students
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-grades.html'">
+Grades
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-timetable.html'">
+Timetable
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-warnings.html'">
+Warnings
+</button>
+
+</aside>
+
+<main class="main-content">
+
+<div class="page-header">
+
+<h1>
+Assignments Management
+</h1>
+
+</div>
+
+<div class="card">
+
+<form id="assignmentForm">
+
+<label>
+Course
+</label>
+
+<select id="courseSelect">
+</select>
+
+<label>
+Assignment Title
+</label>
+
+<input
+id="assignmentTitle"
+required>
+
+<label>
+Description
+</label>
+
+<textarea
+id="assignmentDescription">
+</textarea>
+
+<label>
+Assignment File URL
+</label>
+
+<input
+id="assignmentUrl">
+
+<label>
+Deadline
+</label>
+
+<input
+type="datetime-local"
+id="deadline"
+required>
+
+<button type="submit">
+
+Add Assignment
+
+</button>
+
+</form>
+
+</div>
+
+<div class="card">
+
+<h2>
+Assignments
+</h2>
+
+<div id="assignmentsList">
+
+Loading...
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Students Submissions
+</h2>
+
+<div id="submissionsList">
+
+Loading...
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="admin-assignments.js">
+</script>
+
+</body>
+
+</html>

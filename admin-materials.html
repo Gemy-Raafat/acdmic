@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Materials Management
+</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body class="app-page">
+
+<div class="topbar">
+
+<div class="site-logo">
+
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8hnb1DSP6nHfCkqKZBzSTYflBk0CKhUeqFQ&s">
+
+<span>
+Code Tech
+</span>
+
+</div>
+
+</div>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<div class="sidebar-title">
+Admin Menu
+</div>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-dashboard.html'">
+Dashboard
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-courses.html'">
+Courses
+</button>
+
+<button
+class="nav-btn active">
+Materials
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-assignments.html'">
+Assignments
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-students.html'">
+Students
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-grades.html'">
+Grades
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-timetable.html'">
+Timetable
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-warnings.html'">
+Warnings
+</button>
+
+</aside>
+
+<main class="main-content">
+
+<div class="page-header">
+
+<h1>
+Materials Management
+</h1>
+
+</div>
+
+<div class="card">
+
+<form id="materialForm">
+
+<label>
+Course
+</label>
+
+<select id="courseSelect">
+</select>
+
+<label>
+Week
+</label>
+
+<input
+type="number"
+id="weekNumber"
+required>
+
+<label>
+Material Type
+</label>
+
+<select id="materialType">
+
+<option>
+Lecture
+</option>
+
+<option>
+Sheet
+</option>
+
+<option>
+Lab
+</option>
+
+<option>
+Revision
+</option>
+
+</select>
+
+<label>
+Title
+</label>
+
+<input
+id="materialTitle"
+required>
+
+<label>
+File URL
+</label>
+
+<input
+id="fileUrl"
+placeholder="Google Drive URL">
+
+<button type="submit">
+
+Add Material
+
+</button>
+
+</form>
+
+</div>
+
+<div class="card">
+
+<h2>
+All Materials
+</h2>
+
+<div id="materialsList">
+
+Loading...
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="admin-materials.js">
+</script>
+
+</body>
+
+</html>

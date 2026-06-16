@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code Tech - Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="app-page">
+
+  <div class="topbar">
+    <div class="logo">Code Tech Admin</div>
+    <div>
+  <span id="studentInfo" class="user-mini"></span>
+</div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-title">Admin Menu</div>
+      <button class="nav-btn active" id="refreshBtn">Refresh Data</button>
+      <button class="nav-btn" onclick="document.getElementById('coursesAdmin').scrollIntoView()">Courses</button>
+      <button class="nav-btn" onclick="document.getElementById('materialsAdmin').scrollIntoView()">Materials</button>
+      <button class="nav-btn" onclick="document.getElementById('assignmentsAdmin').scrollIntoView()">Assignments</button>
+      <button class="nav-btn" onclick="document.getElementById('timetableAdmin').scrollIntoView()">Timetable</button>
+      <button class="nav-btn" onclick="document.getElementById('warningsAdmin').scrollIntoView()">Warnings</button>
+      <button class="nav-btn" onclick="document.getElementById('submissionsAdmin').scrollIntoView()">Grades</button>
+      <div class="sidebar-footer">
+  <button id="logoutBtn" class="btn-danger logout-btn">
+    Logout
+  </button>
+</div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <h1>Admin Dashboard</h1>
+        <p class="muted">Manage courses, materials, assignments, timetable, warnings and grades.</p>
+      </div>
+
+      <section class="card" id="coursesAdmin">
+        <h2>Add Course</h2>
+
+        <form id="courseForm">
+          <label>Course title</label>
+          <input id="courseTitle" placeholder="Computer Basic" required />
+
+          <label>Description</label>
+          <textarea id="courseDesc" placeholder="Course description"></textarea>
+
+          <label>Course Image URL optional</label>
+          <input id="courseImage" placeholder="https://..." />
+
+          <button type="submit">Add Course</button>
+        </form>
+      </section>
+
+      <section class="card" id="materialsAdmin">
+        <h2>Add Material</h2>
+
+        <form id="materialForm">
+          <label>Course</label>
+          <select id="materialCourse" required></select>
+
+          <label>Week number</label>
+          <input id="materialWeek" type="number" placeholder="1" required />
+
+          <label>Type</label>
+          <select id="materialType">
+            <option value="Lecture">Lecture</option>
+            <option value="Sheet">Sheet</option>
+            <option value="Lab">Lab</option>
+            <option value="Revision">Revision</option>
+          </select>
+
+          <label>Title</label>
+          <input id="materialTitle" placeholder="Lecture 1" required />
+
+          <label>Release date</label>
+          <input id="materialDate" type="date" required />
+
+          <label>Upload File optional</label>
+          <input id="materialFile" type="file" />
+
+          <label>Or File URL</label>
+          <input id="materialUrl" placeholder="https://drive.google.com/..." />
+
+          <button type="submit">Add Material</button>
+        </form>
+      </section>
+
+      <section class="card" id="assignmentsAdmin">
+        <h2>Add Assignment</h2>
+
+        <form id="assignmentForm">
+          <label>Course</label>
+          <select id="assignmentCourse" required></select>
+
+          <label>Assignment title</label>
+          <input id="assignmentTitle" placeholder="Assignment 1" required />
+
+          <label>Description</label>
+          <textarea id="assignmentDesc" placeholder="Assignment details"></textarea>
+
+          <label>Upload Assignment File optional</label>
+          <input id="assignmentFile" type="file" />
+
+          <label>Or Assignment File URL</label>
+          <input id="assignmentFileUrl" placeholder="https://drive.google.com/..." />
+
+          <label>Release date</label>
+          <input id="assignmentRelease" type="date" required />
+
+          <label>Deadline</label>
+          <input id="assignmentDeadline" type="datetime-local" required />
+
+          <button type="submit">Add Assignment</button>
+        </form>
+      </section>
+
+      <section class="card" id="timetableAdmin">
+        <h2>Add Timetable Session</h2>
+
+        <form id="timetableForm">
+          <label>Day</label>
+          <select id="ttDay" required>
+            <option value="Saturday">Saturday</option>
+            <option value="Sunday">Sunday</option>
+            <option value="Monday">Monday</option>
+            <option value="Tuesday">Tuesday</option>
+            <option value="Wednesday">Wednesday</option>
+            <option value="Thursday">Thursday</option>
+          </select>
+
+          <label>Start Time</label>
+          <input id="ttStart" type="time" required />
+
+          <label>End Time</label>
+          <input id="ttEnd" type="time" required />
+
+          <label>Subject</label>
+          <input id="ttSubject" placeholder="CCNA 1" required />
+
+          <label>Instructor</label>
+          <input id="ttInstructor" placeholder="Dr / Eng Name" />
+
+          <label>Room</label>
+          <input id="ttRoom" placeholder="118" />
+
+          <label>Type</label>
+          <select id="ttType">
+            <option value="Lecture">Lecture</option>
+            <option value="Lab">Lab</option>
+            <option value="Section">Section</option>
+          </select>
+
+          <button type="submit">Add Session</button>
+        </form>
+      </section>
+
+      <section class="card" id="warningsAdmin">
+        <h2>Add Attendance Warning</h2>
+
+        <form id="warningForm">
+          <label>Student ID</label>
+          <input id="warningStudentId" placeholder="2720178" required />
+
+          <label>Course</label>
+          <input id="warningCourse" placeholder="CCNA 1" required />
+
+          <label>Title</label>
+          <input id="warningTitle" placeholder="Attendance Warning" required />
+
+          <label>Message</label>
+          <textarea id="warningMessage" placeholder="You have exceeded absence limit." required></textarea>
+
+          <button type="submit">Add Warning</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Courses List</h2>
+        <div id="coursesList"></div>
+      </section>
+
+      <section class="card">
+        <h2>Materials List</h2>
+        <div id="materialsList"></div>
+      </section>
+
+      <section class="card">
+        <h2>Assignments List</h2>
+        <div id="assignmentsList"></div>
+      </section>
+
+      <section class="card">
+        <h2>Timetable List</h2>
+        <div id="timetableList"></div>
+      </section>
+
+      <section class="card">
+        <h2>Attendance Warnings List</h2>
+        <div id="warningsList"></div>
+      </section>
+
+      <section class="card" id="submissionsAdmin">
+        <h2>Student Submissions / Grades</h2>
+        <div id="submissionsList"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

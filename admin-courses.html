@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Courses Management
+</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body class="app-page">
+
+<div class="topbar">
+
+<div class="site-logo">
+
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8hnb1DSP6nHfCkqKZBzSTYflBk0CKhUeqFQ&s">
+
+<span>
+Code Tech
+</span>
+
+</div>
+
+</div>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<div class="sidebar-title">
+Admin Menu
+</div>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-dashboard.html'">
+Dashboard
+</button>
+
+<button
+class="nav-btn active">
+Courses
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-materials.html'">
+Materials
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-assignments.html'">
+Assignments
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-students.html'">
+Students
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-grades.html'">
+Grades
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-timetable.html'">
+Timetable
+</button>
+
+<button
+class="nav-btn"
+onclick="location.href='admin-warnings.html'">
+Warnings
+</button>
+
+<div class="sidebar-footer">
+
+<button
+id="logoutBtn"
+class="btn-danger logout-btn">
+
+Logout
+
+</button>
+
+</div>
+
+</aside>
+
+<main class="main-content">
+
+<div class="page-header">
+
+<h1>
+Courses Management
+</h1>
+
+</div>
+
+<div class="card">
+
+<form id="courseForm">
+
+<label>
+Course Name
+</label>
+
+<input
+id="courseTitle"
+required>
+
+<label>
+Description
+</label>
+
+<textarea
+id="courseDescription">
+</textarea>
+
+<label>
+Image URL
+</label>
+
+<input
+id="courseImage">
+
+<button type="submit">
+
+Add Course
+
+</button>
+
+</form>
+
+</div>
+
+<div class="card">
+
+<h2>
+All Courses
+</h2>
+
+<div id="coursesList">
+
+Loading...
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="admin-courses.js">
+</script>
+
+</body>
+
+</html>

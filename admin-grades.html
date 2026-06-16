@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code Tech - Grades</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-page">
+
+<div class="topbar">
+    <div class="logo">Code Tech Admin</div>
+</div>
+
+<div class="layout">
+
+   <aside class="sidebar">
+
+<div class="sidebar-title">
+Admin Menu
+</div>
+
+<button class="nav-btn"
+onclick="location.href='admin-dashboard.html'">
+Dashboard
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-students.html'">
+Students
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-courses.html'">
+Courses
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-materials.html'">
+Materials
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-assignments.html'">
+Assignments
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-grades.html'">
+Grades
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-timetable.html'">
+Timetable
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-warnings.html'">
+Warnings
+</button>
+
+<button class="nav-btn"
+onclick="location.href='admin-announcements.html'">
+Announcements
+</button>
+
+<div class="sidebar-footer">
+
+<button
+id="logoutBtn"
+class="btn-danger logout-btn">
+
+Logout
+
+</button>
+
+</div>
+
+</aside>
+
+    <main class="main-content">
+
+        <div class="page-header">
+            <h1>Students Grades</h1>
+        </div>
+
+        <div class="card">
+
+            <label>Student ID</label>
+
+            <input
+                type="text"
+                id="studentId"
+                placeholder="2720178">
+
+            <button id="searchBtn">
+                Search Student
+            </button>
+
+        </div>
+
+        <div
+            id="gradesForm"
+            class="card hidden">
+
+            <h2 id="studentName"></h2>
+
+            <label>Computer Basic</label>
+            <input type="number" id="computerBasic">
+
+            <label>FrontEnd Developer</label>
+            <input type="number" id="frontend">
+
+            <label>Network Programming</label>
+            <input type="number" id="network">
+
+            <label>CCNA 1</label>
+            <input type="number" id="ccna">
+
+            <label>Analysis and ICDL</label>
+            <input type="number" id="analysis">
+
+            <button id="saveGradesBtn">
+                Save Grades
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script type="module" src="admin-grades.js"></script>
+
+</body>
+</html>

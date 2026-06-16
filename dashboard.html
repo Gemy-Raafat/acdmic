@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code Tech - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<div
+id="notificationsPanel"
+class="notifications-panel hidden">
+
+<h3>
+Notifications
+</h3>
+
+<div id="notificationsContainer">
+
+Loading...
+
+</div>
+
+</div>
+
+<body class="app-page">
+
+  <div class="topbar">
+<div class="site-logo">
+
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8hnb1DSP6nHfCkqKZBzSTYflBk0CKhUeqFQ&s">
+
+<span>Code Tech</span>
+
+</div>
+<div class="user-box">
+
+<button
+id="notificationBtn"
+class="notification-btn">
+
+🔔
+
+</button>
+
+<img
+id="headerAvatar"
+class="user-avatar">
+
+<span id="studentInfo"></span>
+
+</div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-title">Main Menu</div>
+      <button class="nav-btn active" id="homeBtn">Home</button>
+      <button class="nav-btn" id="coursesBtn">Courses</button>
+      <button class="nav-btn" id="profileBtn">Profile</button>
+      <button class="nav-btn" id="attendanceBtn">Attendance Warnings</button>
+
+      <div class="sidebar-title">Activities</div>
+      <button class="nav-btn" id="assignmentsBtn">Assignments</button>
+      <button class="nav-btn" id="resultsBtn">Results</button>
+      <button class="nav-btn" id="timetableBtn">Timetables</button>
+      <div class="sidebar-footer">
+  <button id="logoutBtn" class="btn-danger logout-btn">
+    Logout
+  </button>
+</div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <h1 id="pageTitle">Timeline</h1>
+        <p class="muted" id="studentWelcome"></p>
+      </div>
+
+      <section id="homeSection" class="card">
+        <div class="card">
+
+<h2>
+Latest Announcements
+</h2>
+
+<div id="announcementsContainer">
+
+Loading...
+
+</div>
+
+</div>
+        <h2>Welcome to Code Tech LMS</h2>
+        <p class="muted">Use the menu to view courses, materials, assignments, results and profile.</p>
+      </section>
+
+      <section id="coursesSection" class="hidden">
+        <div id="coursesContainer" class="grid-3"></div>
+      </section>
+
+      <section id="materialsSection" class="hidden">
+        <div class="card">
+          <button id="backToCoursesBtn">Back to Courses</button>
+        </div>
+
+        <div class="card">
+          <h2 id="materialsTitle">Materials</h2>
+          <div id="materialsContainer"></div>
+        </div>
+      </section>
+
+      <section id="profileSection" class="hidden">
+        <div class="card">
+          <h2>Profile</h2>
+
+          <div class="profile-box">
+            <img id="profileAvatar" class="avatar" src="" alt="avatar" />
+
+            <div>
+              <h2 id="profileNameText"></h2>
+              <p class="muted" id="profileIdText"></p>
+              <p class="muted" id="profileEmailText"></p>
+            </div>
+          </div>
+
+          <hr />
+
+          <form id="profileForm">
+            <label>Name</label>
+            <input id="profileName" />
+
+            <label>Phone</label>
+            <input id="profilePhone" placeholder="+20..." />
+
+            <label>Profile Image optional</label>
+            <input id="profileImageFile" type="file" accept="image/*" />
+
+            <button type="submit">Save Profile</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="attendanceSection" class="hidden">
+        <div class="card">
+          <h2>Academic Attendance Monitoring</h2>
+          <p class="muted">Official record of attendance warnings.</p>
+        </div>
+
+        <div id="attendanceContainer"></div>
+      </section>
+
+      <section id="assignmentsSection" class="hidden">
+        <div class="card">
+          <h2>Assignments</h2>
+          <div id="assignmentsContainer"></div>
+        </div>
+      </section>
+
+      <section id="resultsSection" class="hidden">
+        <div class="card">
+          <h2>My Results</h2>
+          <div id="resultsContainer"></div>
+        </div>
+      </section>
+
+      <section id="timetableSection" class="hidden">
+        <div class="card">
+          <h2>Timetables</h2>
+          <div id="timetableContainer"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
